@@ -1,0 +1,165 @@
+#+title: Building a Mindset for Constructive Feedback
+#+date: <2026-12-11 Fri>
+#+author: Falk Mielke
+
+
+@@latex: \pagebreak@@
+* Context
+
+In December 2026, we are asked to provide *individual feedback* to colleagues in groups of three.
+The act of interchanging feedback is non-trivial; plenty of advice, experience, and exercise is required to effectively succeed in that complicated aspect of inter-individual thought exchange.
+
+The announcement that we as employees would have to participate in such exchange came on rather short notice.
+I guess that few colleagues in our team have had formal education in the "arts" of giving feedback, which is often classified as a "leadership skill", but, in my opinion, boils down to healthy and empathic human interactions.
+The purpose of this document is to collect essential guidelines to facilitate a fruitful, professional exchange of feedback.
+These guidelines are assembled by a single employee, preparing a mindset which I personally would find helpful and comfortable for the exchange of feedback.
+Some points might generalize to a certain degree, others less, and yet others might be missing, which is why contributions, and feedback, are welcome!
+
+
+* Take-Home Messages
+
++ Be aware and analytic about the character and context of feedback.
++ Strive for a stress-minimizing context.
++ Maximally engage in perspective-taking, which can for example be facilitated by the concepts of "Non-Violent Communication".
++ Feedback is strengthened professional commitment and should be well prepared.
++ Improve the chance of acceptance by providing concrete observations and suggestions.
++ Make sure suggestions are actionable.
++ There is an optimal timing for feedback - neither "immediately", nor "estrangingly delayed" are good options.
++ It is entirely up to the recipient to reflect on or even follow-up on the feedback.
++ Build an open mindset for constructive feedback, with the goal of improving long-term repeated interactions with colleagues.
++ Accept that there are persons for whom and situations in which your feedback is not desired.
+
+
+* Evaluation Character
+
+Feedback is, for most people, intuitively perceived as an evaluation of their work.
+This can cause anxiety and stress on both sides.
+
+> Both sides, *provider* and *recipient*, must put maximum efforts into avoiding stress in the opposite.
+
+This is one reason for applying the method of "360° Feedback" - which usually misses its effect if there is a hierarchical gradient between participants.
+Another measure to ease stress is to situate the actual exchange in a comfortable, relaxing context (e.g. coffee bar).
+Finally, it should be clarified and agreed upon that feedback has no enforcing or disciplinary consequences for the recipient (as opposed to orders or instructions; /cf./ [[Expectations]]).
+
+
+* External Perspective
+
+All participants must be aware that theirs is an external perspective.
+
+For the _provider_, assume that the person receiving feedback did always do their best to perform well.
++ Feedback may not be accusing or reproachful.
++ Support your feedback with concrete observations ("show, don't tell").
++ Do not generalize lightly; best do not generalize at all. A single observation (N=1) of behavior does not justify a profound judgment of another persons' habits or character. Avoid terms like "you always" / "all the time"...
+
+For the _recipient_, assume that the intention of the provider is constructive and helpful.
++ Be open for an external perspective which generally differs from your own.
++ Accept that that perspective might be incomplete, and therefore not an accurate judgment of your performance (decoupling feedback and evaluation).
++ Take time (after the feedback moment) to rationalize the provider's point.
+
+
+A good strategy to explicitly incorporate the limited, external perspective into the feedback process by *supporting it with concrete observations*.
+This should be wrapped in a language structure which also formalizes the provider's perspective and concrete suggestions (e.g. "I observed... this seems to me as if... I therefore suggest ...").
+
+Ask for each others' perspective: "how did you feel in that situation?"
+
+
+"Non-Violent Communication" (NVC) is an excellent guide to support the feedback process,
+in the sense that it helps both sides to analytically think about *observations, feelings, and (hidden/intrinsic) needs*, and formulate a *request* @@latex:\footnote{NVC is, despite the hippie name, a useful, evidence-based concept and framework to improve your interaction with conspecifics - go read up on it!}@@.
+
+
+
+* Personal, but Professional
+
+Feedback is, per definition, personal.
+Providers should only give feedback which they can really relate to and commit, and which in turn relate to the recipient's work: avoid overly general statements.
+
+However, it is crucial that feedback is limited to the professional interaction of participants: do not give feedback on a person's private actions, opinions, or character.
+
+In order to be technically "professional", feedback must be well prepared.
+Pay attention to formulations and potential perspective limits.
+Be committed to the feedback you give.
+On written feedback, this could be supported by a hand-written, personal note and signature at the end of an otherwise heartless form.
+
+Obviously, feedback which is direct, i.e. not via a "person in the middle", has a much higher chance of acceptance.
+
+
+* Intrinsic Imbalance
+The major intention of good feedback is to provide the recipient with a growth perspective.
+However, people hardly grow on skills which they have already mastered.
+
+This explains why the feedback process is intrinsically imbalanced (focusing on areas of potential improvement), which all parties should be constantly aware of.
+
+It helps to intentionally counteract this imbalance:
+always think of and recount positive instances of mutual cooperation during the feedback period, even if those might seem evident (hint: they are not).
+
+
+There are different options to incorporate the positive observations, up to personal preference: either split the whole feedback into paragraphs, or flank negative points with positive ones where appropriate.
+
+
+* Tangible and Actionable
+
+As mentioned above, abstract and general feedback has a low chance of being incorporated into the recipient's growth trajectory.
+The provider should couple their feedback to actual observations, wrap them in "stories" of actual events, and put the focus on tangible, constructive tips for the recipient.
+
+Likewise, feedback must be *actionable*: the recipient has no value in feedback on particular events on which they had no active influence.
+Neither can they tackle suggested changes which are beyond their power to achieve.
+Simply put, make sure that your suggestions are realistic to achieve.
+
+
+* Timing - Neither Warm, Nor Cold
+
+The longer feedback is postponed, the more does it loose its effectiveness.
+Commenting on an event which happened half a year ago will have little effect, no matter how well the observation is framed.
+Feedback must happen timely to be relevant for a person's behavior.
+
+This, however, conflicts with the need of preparation and commitment mentioned above.
+If feedback is quick and impulsive, it has the tendency to be too direct and misunderstood, for example by being overloaded with situational emotions.
+Good rule of thumb is to take at least a day and night to let your feedback settle and ripe, reviewing it carefully afterwards with maximum perspective-taking.
+
+In conclusion, feedback should not be served "hot", neither "cold" - ideally, it is lukewarm and thereby palatable. =*g*=
+
+In an ideal world, feedback would be provided continuously.
+However, this requires exceptional oversight, skill, and experience of all people involved, which is why (occasionally, or not) it can be the better choice to not give feedback.
+
+
+* Expectations
+
+Again, "Non-Violent Communication" applies: be mindful of the mutual intrinsic need to continue a productive, professional working relation.
+Assume that the intention of the provider is not to blame or criticize.
+Assume that the intention of the recipient is to learn and improve ("personal growth mindset").
+
+However, despite these assumptions, provide feedback without any expectation of change.
+In particular, do not expect to change the character of the recipient (and therefore best filter feedback which solely points at the recipient's character).
+Handling the feedback is entirely up to the recipient, and should not be followed-up by the provider.
+
+As a recipient, it is a good habit to thank the provider for their feedback, which should be perceived as a generous offer to help you improve.
+Avoid starting an argument or discussion in an attempt to justify or rationalize your behavior.
+It is entirely up to you to proceed with the feedback, and the options range from utter ignorance to wholehearted adoption.
+
+
+* Mindset
+
+Needless to repeat, the interaction should be respectful and supportive, as is general habit for our professional environment.
+
+A useful analogy which might facilitate mutual empathy is the "roommate" or "partner" perspective:
+How would you like to give or receive suggestions to or from a roommate, or even a partner, i.e. a person with which you expect continued cooperation?
+For that is what both parties of feedback should strive for: a continued, improved professional relationship.
+
+This analogy is limited, of course, since reparational grooming or the exchange of tenderness are rarely an option in Western work environments.
+Professional interactions can be harsher and more unforgiving than private-personal interactions...
+which is why it might be a good idea to establish the "comfortable context" (see "[[Evaluation Character]]") on a regular basis, even without the exchange of feedback.
+
+Accept and respect that colleagues might not desire feedback at the time when yearly evaluation is due, and rather try to be mindful for situations when they do.
+This can be short- or long term, e.g. due to their general attitude, or due to the persons private life; at any rate, a "feedback-avoiding mindset" should be respected.
+For some people, an open mindset for feedback can take time to develop and cannot be fostered.
+Any feedback inevitably affects a professional-personal relation, and requires a lot of empathy to be given effectively.
+
+
+* References
+
+Guides on "how to give feedback" exist in many forms and colors.
+These are the ones which I used to re-activate and organize my prior knowledge.
+
++ https://www.workhuman.com/blog/effective-feedback/
++ https://www.bcit.ca/files/respect/how_to_give_and_receive_feedback.pdf
++ (overview Non-Violent Communication / Rosenberg) https://www.toolshero.nl/communicatie-modellen/geweldloze-communicatie-rosenberg/
